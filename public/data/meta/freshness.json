@@ -5,11 +5,11 @@
       "issues_scraped": "2026-07-08T12:00:00Z",
       "issues_scored": "2026-07-08T12:00:00Z",
       "next_steps_generated": "2026-06-05T12:00:00Z",
-      "needs_rescrape": false,
-      "last_attempt_at": "2026-12-05T21:14:04.098400+00:00",
-      "status": "updated",
+      "needs_rescrape": true,
+      "last_attempt_at": "2026-12-06T21:11:21.841358+00:00",
+      "status": "failed",
       "last_successful_fetch_at": "2026-12-05T21:14:05.190901+00:00",
-      "error": null,
+      "error": "Source collection failed; last known good records retained.",
       "record_count": 260
     },
     "orange-92868": {
@@ -18,7 +18,7 @@
       "issues_scored": "2026-07-08T12:00:00Z",
       "next_steps_generated": "2026-06-05T12:00:00Z",
       "needs_rescrape": true,
-      "last_attempt_at": "2026-12-05T21:14:05.240738+00:00",
+      "last_attempt_at": "2026-12-06T21:11:24.014816+00:00",
       "status": "unsupported",
       "error": "Automated source is not configured."
     }
@@ -80,8 +80,8 @@
       "needs_manifesto_update": true
     }
   },
-  "last_full_run": "2026-12-05T21:14:05.241552+00:00",
-  "last_run_status": "partial",
+  "last_full_run": "2026-12-06T21:11:24.015864+00:00",
+  "last_run_status": "error",
   "last_run_errors": [],
   "schema_version": 1
 }
