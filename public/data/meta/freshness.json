@@ -6,7 +6,7 @@
       "issues_scored": "2026-07-08T12:00:00Z",
       "next_steps_generated": "2026-06-05T12:00:00Z",
       "needs_rescrape": true,
-      "last_attempt_at": "2026-12-16T21:38:13.026689+00:00",
+      "last_attempt_at": "2026-12-17T18:17:32.135142+00:00",
       "status": "failed",
       "last_successful_fetch_at": "2026-12-05T21:14:05.190901+00:00",
       "error": "Source collection failed; last known good records retained.",
@@ -18,7 +18,7 @@
       "issues_scored": "2026-07-08T12:00:00Z",
       "next_steps_generated": "2026-06-05T12:00:00Z",
       "needs_rescrape": true,
-      "last_attempt_at": "2026-12-16T21:38:13.282064+00:00",
+      "last_attempt_at": "2026-12-17T18:17:32.272321+00:00",
       "status": "unsupported",
       "error": "Automated source is not configured."
     }
@@ -80,7 +80,7 @@
       "needs_manifesto_update": true
     }
   },
-  "last_full_run": "2026-12-16T21:38:13.283060+00:00",
+  "last_full_run": "2026-12-17T18:17:32.273416+00:00",
   "last_run_status": "error",
   "last_run_errors": [],
   "schema_version": 1
